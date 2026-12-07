@@ -35,7 +35,7 @@ export default function AdminLayout({ children }) {
   return (
     <div className="min-h-screen">
       <header className="sticky top-0 z-40 border-b border-pink-100 bg-white/90 pt-[env(safe-area-inset-top)] backdrop-blur">
-        <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-3 py-3 sm:px-6">
+        <div className={`mx-auto flex w-full items-center justify-between gap-3 px-3 py-3 sm:px-6 ${isBeranda ? "" : "max-w-7xl"}`}>
           <Link href="/admin/beranda" className="flex min-w-0 items-center gap-2">
             <Image
               src="/posdigi-app-logo-20261104.png"
@@ -56,7 +56,7 @@ export default function AdminLayout({ children }) {
         </div>
       </header>
 
-      <main className="mx-auto w-full max-w-7xl px-3 pb-28 pt-4 sm:px-6 sm:pt-6 md:pb-32">
+      <main className={`mx-auto w-full px-3 pb-28 pt-4 sm:px-6 sm:pt-6 md:pb-32 ${isBeranda ? "" : "max-w-7xl"}`}>
         {children}
       </main>
 
